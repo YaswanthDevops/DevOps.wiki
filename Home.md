@@ -1,5 +1,5 @@
-Implementing Effective CI/CD Pipeline using 🌩️ Azure DevOps, 🐳 Docker, ☸️ Kubernetes, and 🛠️ Terraform
-The project employs a robust Continuous Integration and Continuous Deployment (CI/CD) approach utilizing Azure DevOps, Docker, Kubernetes, SonarCloud, Terraform, and PowerShell. The key steps of the project implementation are outlined below:
+### ## **Implementing Effective CI/CD Pipeline using 🌩️ Azure DevOps, 🐳 Docker, ☸️ Kubernetes, and 🛠️ Terraform**
+### ## **The project employs a robust Continuous Integration and Continuous Deployment (CI/CD) approach utilizing Azure DevOps, Docker, Kubernetes, SonarCloud, Terraform, and PowerShell. The key steps of the project implementation are outlined below:**
 
 Step 1: Infrastructure as Code (IAAC) with Azure DevOps An Azure-based build pipeline is initiated to create the requisite infrastructure, including storage accounts, Azure Key Vault, and virtual machines. This process ensures efficient and scalable resource provisioning.
 
